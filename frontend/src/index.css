@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Nanum";
+  src: url("/src/fonts/NanumGothic-Regular.ttf");
+}
+*{
+  padding: 0;
+  margin: 0;
+  font-family: "Nanum";
+}
+.bg-general{
+  background: rgba(59, 130, 246, 1);
+  background: linear-gradient(180deg, rgba(31, 41, 55, 0.6) 0%, rgba(59, 130, 246, 1) 100%);
+}
